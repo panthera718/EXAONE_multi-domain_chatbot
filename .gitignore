@@ -1,0 +1,61 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Jupyter/cache
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment / secrets
+.env
+.env.*
+*.log
+
+# Local model directories
+models/
+../models/
+**/models/
+
+# Generated raw and SFT data
+data/raw/*.jsonl
+data/sft/*.jsonl
+
+# Keep directory placeholders if created
+!data/raw/.gitkeep
+!data/sft/.gitkeep
+!data/images/.gitkeep
+
+# Generated RAG indexes
+outputs/index/*
+!outputs/index/.gitkeep
+
+# Generated LoRA adapters and checkpoints
+outputs/adapters/*
+!outputs/adapters/.gitkeep
+
+# Large ML artifacts
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.faiss
+
+# Backups
+backups/
+*.tar.gz
+*.zip
